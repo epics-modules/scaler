@@ -184,8 +184,8 @@ struct rpvtStruct {
 	CALLBACK *pcallbacks;
 };
 
-static void do_alarm();
-static void monitor();
+static void do_alarm(scalerRecord *pscal);
+static void monitor(scalerRecord *pscal);
 static void updateCounts(scalerRecord *pscal);
 
 static void deviceCallbackFunc(CALLBACK *pcb)

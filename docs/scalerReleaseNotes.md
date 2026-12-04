@@ -13,6 +13,10 @@ nav_order: 2
 - TOC
 {:toc}
 
+## Release 4.2 (unreleased)
+
+* Fixed C23 build issues.
+
 ## Release 4.1 (Jun. 7, 2023)
 
 * Buffer out-of-bounds access fixed in drvScaler974.cpp 

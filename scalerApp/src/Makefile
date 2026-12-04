@@ -7,6 +7,7 @@ include $(TOP)/configure/CONFIG
 
 # For base-7
 USR_CPPFLAGS += -DUSE_TYPED_RSET
+USR_CPPFLAGS += -DUSE_TYPED_DSET
 
 #=============================
 # Create scalerRecord.h from scalerRecord.dbd
