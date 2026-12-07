@@ -6,7 +6,7 @@ APS BCDA synApps module: scaler
 Contact: Keenan Lang
 
 For more information about synApps, see
-   [https://www.aps.anl.gov/BCDA/synApps](https://epics-synapps.github.io/support)
+   https://epics-synapps.github.io/support
    
 The synApps *support* repository is located at https://github.com/EPICS-synApps/support
 
