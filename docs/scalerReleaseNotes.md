@@ -13,9 +13,18 @@ nav_order: 2
 - TOC
 {:toc}
 
-## Release 4.2 (unreleased)
+## Release 4.2 (Dec. 7, 2026)
 
-* Fixed C23 build issues.
+* Fixed C23 build issues
+* scalerRecord: a `RATE` write is clamped to the 0-60 range, but the clamped
+  value was posted on the `.TP` field instead of `.RATE`. Clients subscribed
+  to `.RATE` no longer see a stale value, and `.TP` no longer receives a
+  spurious no-change event.
+* scalerRecord: the `S1`-`Sn` value fields are now posted with the record's
+  full monitor mask instead of a literal `DBE_LOG`, so alarm-severity changes
+  (`DBE_ALARM`) reach subscribers.
+* The test IOC no longer builds by default. Set `BUILD_IOCS = YES` in
+  `configure/CONFIG_SITE.local` to build it.
 
 ## Release 4.1 (Jun. 7, 2023)
 
